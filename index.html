@@ -23,7 +23,7 @@ small{opacity:.75;display:block}
 <p id="cnt" hidden>عدد التنزيلات: <b id="n" dir="ltr"></b></p>
 <p>انشر الخير، وشارك التطبيق:<br><a class="btn" href="https://wa.me/?text=%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%C2%AB%D8%A7%D9%84%D9%85%D8%B5%D8%AD%D9%81%C2%BB%20%D9%85%D8%AC%D8%A7%D9%86%D9%8A%20%D9%84%D9%87%D9%88%D8%A7%D8%AA%D9%81%20%D8%A3%D9%86%D8%AF%D8%B1%D9%88%D9%8A%D8%AF%20https%3A//becologie.github.io/becologie/" rel="noopener">واتساب</a> <a class="btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fbecologie.github.io%2Fbecologie%2F" rel="noopener">فيسبوك</a> <a class="btn" href="https://t.me/share/url?url=https%3A%2F%2Fbecologie.github.io%2Fbecologie%2F&amp;text=%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%C2%AB%D8%A7%D9%84%D9%85%D8%B5%D8%AD%D9%81%C2%BB%20%D9%85%D8%AC%D8%A7%D9%86%D9%8A%20%D9%84%D9%87%D9%88%D8%A7%D8%AA%D9%81%20%D8%A3%D9%86%D8%AF%D8%B1%D9%88%D9%8A%D8%AF" rel="noopener">تيليغرام</a></p>
 <p id="support">التطبيق مجاني، ودعمك اختياري.<br><a class="btn" href="https://wise.com/pay/me/rachida408" target="_blank" rel="noopener">ادعم التطوير بـ 1$</a><br><small>الدفع عبر Wise، ويحتاج إلى حساب فيه.</small></p>
-<small>الإصدار 18، لهواتف أندرويد. يُثبّت من خارج متجر التطبيقات، وقد يطلب هاتفك السماح بالتثبيت من المتصفح.</small></section>
+<small>الإصدار 19، لهواتف أندرويد. يُثبّت من خارج متجر التطبيقات، وقد يطلب هاتفك السماح بالتثبيت من المتصفح.</small></section>
 <section><small>نص المصحف: مجمع الملك فهد لطباعة المصحف الشريف. التفسير: «المختصر في تفسير القرآن الكريم»، مركز تفسير للدراسات القرآنية. أسباب النزول: «الجامع الوجيز» للدكتور أيمن فاتح آل عامر. إعداد: آيت مجبر رشيد.</small></section>
 <script>
 (function(){
@@ -31,7 +31,7 @@ var U='https://abacus.jasoncameron.dev/',K='becologie-mushaf/apk',box=document.g
 function show(v){if(typeof v==='number'&&v>=0){n.textContent=String(v).replace(/\B(?=(\d{3})+$)/g,' ');box.hidden=false}}
 fetch(U+'get/'+K).then(function(r){return r.status===404?{value:0}:r.json()}).then(function(d){show(d.value)}).catch(function(){});
 document.getElementById('dl').addEventListener('click',function(){
-try{if(localStorage.getItem('mushaf-dl')==='18')return;localStorage.setItem('mushaf-dl','18')}catch(e){}
+try{if(localStorage.getItem('mushaf-dl')==='19')return;localStorage.setItem('mushaf-dl','19')}catch(e){}
 fetch(U+'hit/'+K,{keepalive:true}).then(function(r){return r.json()}).then(function(d){show(d.value)}).catch(function(){});
 });
 })();
